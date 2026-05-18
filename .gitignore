@@ -57,3 +57,5 @@ TestResult.xml
 nunit-*.xml
 /.vs/demoLast.slnx/v18/DocumentLayout.backup.json
 /.vs/demoLast.slnx/FileContentIndex
+/.vs/demoproject.slnx
+/.vs
