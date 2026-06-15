@@ -1,0 +1,37 @@
+﻿<form method="post" action="/Account/Register">
+
+    <input name="username" placeholder="User Name" />
+
+    <input name="password" placeholder="Password" />
+
+    <select name="role">
+        @foreach (var r in ViewBag.Roles)
+        {
+            <option value="@r.Name">@r.Name</option>
+        }
+    </select>
+
+    <button type="submit">Create User</button>
+    <a href="/Account/Register">Users</a>
+</form>
+
+
+<hr />
+
+<h2>User List</h2>
+
+<table border="1" cellpadding="10">
+    <tr>
+        <th>User Name</th>
+        <th>Email</th>
+    </tr>
+
+    @foreach (var user in Model)
+    {
+        <tr>
+            <td>@user.UserName</td>
+            <td>@user.Email</td>
+        </tr>
+    }
+
+</table>

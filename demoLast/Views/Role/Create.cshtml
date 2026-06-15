@@ -1,0 +1,34 @@
+﻿@model List<Microsoft.AspNetCore.Identity.IdentityRole>
+
+@{
+    ViewData["Title"] = "Create Role";
+}
+
+<h2>Create Role</h2>
+
+<form method="post" action="/Role/CreateRole">
+
+    <label>Role Name</label>
+    <input type="text" name="roleName" required />
+
+    <button type="submit">Create</button>
+
+</form>
+
+<hr />
+
+<h3>Role List</h3>
+
+<table border="1" cellpadding="10">
+    <tr>
+        <th>Role Name</th>
+    </tr>
+
+    @foreach (var role in Model)
+    {
+        <tr>
+            <td>@role.Name</td>
+        </tr>
+    }
+
+</table>
